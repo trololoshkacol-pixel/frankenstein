@@ -76,11 +76,11 @@ class MainActivity : Activity() {
         webView.addJavascriptInterface(Bridge(), "FrankensteinBridge")
         webView.webViewClient = object : WebViewClient() {
             override fun shouldInterceptRequest(view: WebView, request: WebResourceRequest) =
-                assetLoader.intercept(request.url)
+                assetLoader.shouldInterceptRequest(request.url)
 
             @Suppress("OverridingDeprecatedMember")
             override fun shouldInterceptRequest(view: WebView, url: String) =
-                assetLoader.intercept(url)
+                assetLoader.shouldInterceptRequest(android.net.Uri.parse(url))
         }
 
         webView.loadUrl("https://appassets.androidplatform.net/assets/index.html")
