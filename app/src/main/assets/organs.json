@@ -1,0 +1,16 @@
+[
+  {"id":"cat","name":"КОШАЧИЙ ГЛАЗ","project":"The Cat API","kind":"api","desc":"бесконечный поток кошек"},
+  {"id":"xkcd","name":"КОМИКС-СЕКЦИЯ","project":"XKCD","kind":"api","desc":"свежий комикс о науке"},
+  {"id":"chuck","name":"КУЛАК НОРРИСА","project":"Chuck Norris API","kind":"api","desc":"факты, от которых дрожит скальпель"},
+  {"id":"advice","name":"ГЛОТКА МУДРОСТИ","project":"Advice Slip","kind":"api","desc":"совет случайного оракула"},
+  {"id":"wiki","name":"КОРА ВИКИПЕДИИ","project":"Wikipedia REST","kind":"api","desc":"случайный фрагмент человеческой памяти"},
+  {"id":"weather","name":"ТЕРМОМЕТР","project":"Open-Meteo","kind":"api","desc":"погода в Алматы, зашита в грудь"},
+  {"id":"rates","name":"СЧЁТЧИК КУРСОВ","project":"Frankfurter","kind":"api","desc":"деньги, конвертированные в тревогу"},
+  {"id":"agify","name":"ЧЕРЕП ПРЕДСКАЗАНИЯ","project":"Agify","kind":"api","desc":"угадывает возраст по имени"},
+  {"id":"ocr","name":"ГЛАЗ-СКАНЕР","project":"Tesseract.js","kind":"lib","desc":"читает текст с картинки в браузере"},
+  {"id":"qr","name":"ПАСПОРТ-ШТРИХ","project":"ZXing + qrcode","kind":"lib","desc":"кодирует душу монстра в QR"},
+  {"id":"md","name":"ПЕРЕВОДЧИК","project":"marked + DOMPurify","kind":"lib","desc":"markdown в безопасный HTML"},
+  {"id":"hash","name":"ПЕПЕЛЬНИЦА","project":"node:crypto / MessageDigest","kind":"lib","desc":"сжигает текст в хэш"},
+  {"id":"chart","name":"ЭЛЕКТРОКАРДИОГРАММА","project":"Chart.js","kind":"lib","desc":"рисует графики в стиле ЭКГ"},
+  {"id":"server","name":"НЕРВНАЯ СИСТЕМА","project":"Express / Kotlin","kind":"lib","desc":"соединяет все органы в одно тело"}
+]

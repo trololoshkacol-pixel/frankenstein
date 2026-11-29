@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#070b09" />
+  <title>ФРЕНКИНШТЕЙН — лаборатория</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="bolt">⚡</div>
+      <div>
+        <h1>ФРЕНКИНШТЕЙН</h1>
+        <p class="tagline">сшит из открытых проектов · <span id="organCount">…</span> органов · работает (почти)</p>
+      </div>
+    </div>
+    <div class="status">
+      <span class="led" id="led"></span>
+      <span id="statusText">подключаюсь…</span>
+    </div>
+  </header>
+
+  <main>
+    <section class="stage panel">
+      <div class="stage-head">
+        <div>
+          <div class="eyebrow">ГЛАВНЫЙ СТЕНД // ПРОЦЕДУРА ОЖИВЛЕНИЯ</div>
+          <h2>Сшей монстра из того, что нашлось</h2>
+          <p class="muted">Каждая кнопка подключает очередной донорский орган. Ни один коммит не пострадал.</p>
+        </div>
+      </div>
+      <button id="animateBtn" class="big-btn">
+        <span class="big-btn-icon">⚡</span>
+        <span>ОЖИВИ СУЩЕСТВО</span>
+      </button>
+      <div id="weld" class="weld hidden"></div>
+      <div id="creature" class="creature hidden"></div>
+    </section>
+
+    <section class="section-title">
+      <span>ОРГАНЫ / ДОНОРЫ</span>
+      <span class="dots"></span>
+      <span id="organMeta"></span>
+    </section>
+
+    <section class="grid" id="organGrid"></section>
+
+    <section class="panel log-panel">
+      <div class="eyebrow">ЖУРНАЛ ЛАБОРАТОРИИ</div>
+      <div id="log" class="log" aria-live="polite"></div>
+    </section>
+
+    <footer>
+      <p>Френкинштейн сшит из open-source библиотек и бесплатных публичных API. Никаких ключей, никакой магии — только провода и npm.</p>
+      <p class="muted" id="uptime"></p>
+    </footer>
+  </main>
+
+  <script src="vendor/chart.umd.min.js"></script>
+  <script src="vendor/tesseract.min.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
